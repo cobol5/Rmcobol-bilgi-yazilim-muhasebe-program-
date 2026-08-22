@@ -1,0 +1,7 @@
+           SELECT GARSON ASSIGN TO RANDOM "GARSON.DAT"
+                  ORGANIZATION INDEXED
+                  ACCESS MODE DYNAMIC
+                  RECORD KEY G-SIRA-NO
+                  ALTERNATE RECORD KEY G-ADSOY    WITH DUPLICATES
+                  ALTERNATE RECORD KEY G-BABA-ADI   WITH DUPLICATES
+                  FILE STATUS HA.
